@@ -8,6 +8,7 @@ Here you can find my writeups and proof of concepts for the vulnerabilities I ha
 
 | Title | Severity (CVSS) | References (CVE, GHSA, etc.) |
 |-------|----------|------------|
+| [ Open redirect after login via back_url ](disclosures/006_openproject-open-redirect/README.md) | Moderate (6.1) |- CVE: TBA <br>- [GHSA-g286-c3jm-hf2p](https://github.com/opf/openproject/security/advisories/GHSA-g286-c3jm-hf2p) |
 | [Root RCE via Arbitrary File Write in GeoIP Alias Importer](disclosures/001_opnsense-rce-file-write-geoip/README.md) | Critical (9.9) |- [CVE-2026-57155](https://nvd.nist.gov/vuln/detail/CVE-2026-57155) <br>- [GHSA-wjqq-rfmm-v5h3](https://github.com/opnsense/core/security/advisories/GHSA-wjqq-rfmm-v5h3) <br>- [Blog Post](https://hackerask.com/posts/opnsense/) |
 | [Stored XSS in Firewall Rules/NAT pages via a HTML-attribute breakout](disclosures/002_opnsense-stored-xss-firewall-rules-nat-attribute/README.md) | Moderate (5.4) |- [CVE-2026-58391](https://nvd.nist.gov/vuln/detail/CVE-2026-58391) <br>- [GHSA-2xrm-p255-p43h](https://github.com/opnsense/core/security/advisories/GHSA-2xrm-p255-p43h) <br>- [Blog Post](https://hackerask.com/posts/opnsense/) |
 | [Stored XSS in Services: NTP GPS](disclosures/003_opnsense-stored-xss-ntp-gps/README.md) | Moderate (5.4) |- [CVE-2026-58392](https://nvd.nist.gov/vuln/detail/CVE-2026-58392) <br>- [GHSA-h793-67jm-j4m5](https://github.com/opnsense/core/security/advisories/GHSA-h793-67jm-j4m5) <br>- [Blog Post](https://hackerask.com/posts/opnsense/) |
